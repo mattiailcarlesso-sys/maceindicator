@@ -1,0 +1,19 @@
+MACE INDICATOR - Minecraft 26.2 (Fabric, solo client)
+
+COME OTTENERE IL .JAR (senza installare nulla)
+1. Crea un account gratuito su github.com
+2. Clicca "+" in alto a destra -> "New repository" -> nome: maceindicator -> Create repository
+3. Nella pagina del repository clicca "uploading an existing file"
+4. Apri questa cartella sul PC, seleziona TUTTO il contenuto (inclusa la cartella nascosta .github)
+   e trascinalo nella pagina. Poi clicca "Commit changes".
+5. Vai nel tab "Actions": parte da solo il build (3-5 minuti). Aspetta la spunta verde.
+6. Clicca sul build -> in fondo "Artifacts" -> scarica "MaceIndicator-jar" (e' uno zip).
+7. Estrai lo zip: dentro c'e' maceindicator-1.0.0.jar
+
+COME INSTALLARLO SU LUNAR CLIENT
+1. Lunar -> nuovo profilo -> Fabric -> 26.2
+2. Scarica Fabric API 26.2 da modrinth.com/mod/fabric-api (Minecraft 26.2 + Fabric)
+3. Profilo -> tab Mods -> icona cartella -> copia dentro maceindicator-1.0.0.jar e il jar di Fabric API
+4. Avvia il profilo, prendi una Mace in mano
+
+Se il build fallisce (croce rossa) in Actions, apri il build, copia l'errore e mandalo a Claude.
